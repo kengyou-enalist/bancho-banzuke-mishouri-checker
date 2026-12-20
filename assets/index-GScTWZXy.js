@@ -30,7 +30,7 @@
       <li>本ツールの使用は自己責任</li>
       <li>損失や不利益について作成者は一切の責任を負わない</li>
     </ul>
-  </footer>`,Y='<header class="top"><h1>押忍！番長番付 対決未勝利終了判定</h1></header>';function gt(){m.innerHTML=`
+  </footer>`,Y='<header class="top"><div class="top-in"><span class="top-kishu">押忍！番長番付</span><h1>対決未勝利終了判定</h1></div></header>';function gt(){m.innerHTML=`
     ${Y}
     <main class="layout">
       <section class="panel">
